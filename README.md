@@ -1,23 +1,23 @@
 # Newfoundland_Atlas
 
-Trail Species 
+### Trial Species 
 
-White-throated Sparrow
+- White-throated Sparrow
 
-Herring Gull
+- Herring Gull
 
-Green-winged Teal
+- Green-winged Teal
 
-Common Yellowthroat
+- Common Yellowthroat
 
-Bald Eagle
+- Bald Eagle
 
-Song Sparrow
+- Song Sparrow
 
-American Redstart
+- American Redstart
 
-American Pipit
+- American Pipit
 
-Gray-cheeked Thrush
+- Gray-cheeked Thrush
 
-Olive-sided Flycatcher
+- Olive-sided Flycatcher
